@@ -2,7 +2,7 @@
 
 Real-time Solana blockchain trend analysis and new token detection tool.
 
-Built for **Solana Hackathon 2024** - Alpha Hunter Tools Track
+Built for **vibe coding** - Alpha Hunter Tools Track
 
 ## Features
 
